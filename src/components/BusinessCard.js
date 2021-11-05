@@ -3,7 +3,7 @@ import React from "react";
 const BusinessCard = ({ Values }) => {
   const { Staffid,Name, Designation, Phone, Email } = Values;
   return (
-    <article className="BusinessCard" style={{backgroundImage:"url(/design3.jpg)",backgroundSize:"cover",position:"relative"}}>
+    <article className="BusinessCard" style={{backgroundImage:"url(/design3.jpg)",backgroundSize:"cover",position:"relative",outline:"none"}}>
 
       <h3 style={{position: "absolute",top:"-5.5%",left:"6.7%",width:"auto",color:"#fff",fontSize:"32px",fontFamily:"arial",display:"inline-block",width:"auto"}}>{Name}</h3>
       <p  style={{position: "absolute",top:"3%",left:"3%",width:"auto",color:"#fff",fontSize:"32px",fontFamily:"arial",display:"inline-block",width:"auto"}}>{Designation}</p>
