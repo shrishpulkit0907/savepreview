@@ -4,11 +4,14 @@ import Form from "./Form";
 import Preview from "./Preview";
 
 const App = () => {
+  
+  const [Staffid, setStaffid] = useState("");
   const [Name, setName] = useState("");
   const [Designation, setDesignation] = useState("");
   const [Phone, setPhone] = useState("");
   const [Email, setEmail] = useState("");
   const Values = {
+    Staffid,
     Name,
     Designation,
     Phone,
@@ -16,6 +19,7 @@ const App = () => {
   };
   const handleChange = e => {
     const setField = {
+      setStaffid,
       setName,
       setDesignation,
       setPhone,
